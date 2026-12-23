@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="de-CH">
+<!-- KONTAKT-SCHALTER: data-kontakt="aus" blendet alles rund um Kundenkontakt aus
+     (Menüpunkt, Button im Intro, Kontaktbereich mit Formular, Timeline-Clip, 5 Effekte, Datenschutz-Text).
+     Wieder einblenden: "aus" durch "an" ersetzen. Gelöscht wurde nichts. -->
+<html lang="de-CH" data-kontakt="aus">
 
 <head>
     <meta charset="UTF-8">
@@ -23,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=3.5.0">
+    <link rel="stylesheet" href="style.css?v=3.6.0">
     <link rel="icon" type="image/png" href="favicon.png" id="favicon">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <script src="fehler.js?v=1" data-critical></script>
@@ -76,7 +79,7 @@
             <a href="#skills">Skills</a>
             <a href="#werdegang">Werdegang</a>
             <a href="#extras">Extras</a>
-            <a href="#kontakt">Kontakt</a>
+            <a class="nur-kontakt" href="#kontakt">Kontakt</a>
         </nav>
         <div class="top-actions">
             <button class="fx-btn" id="fx-btn" type="button" aria-expanded="false" aria-controls="fx-panel">FX</button>
@@ -92,7 +95,7 @@
             <a href="#skills">Skills</a>
             <a href="#werdegang">Werdegang</a>
             <a href="#extras">Extras</a>
-            <a href="#kontakt">Kontakt</a>
+            <a class="nur-kontakt" href="#kontakt">Kontakt</a>
         </nav>
     </div>
 
@@ -136,7 +139,7 @@
                 <p class="hero-lede" id="hero-lede">Ich fotografiere Sport, schneide Videos und gestalte Grafiken, die man sich gerne zweimal anschaut. Mediamatiker aus Baden.</p>
                 <div class="hero-actions">
                     <a class="btn btn-solid" href="#arbeiten">Arbeiten ansehen</a>
-                    <a class="btn btn-line" href="#kontakt">Kontakt aufnehmen</a>
+                    <a class="btn btn-line nur-kontakt" href="#kontakt">Kontakt aufnehmen</a>
                 </div>
             </div>
         </section>
@@ -366,7 +369,7 @@
         </section>
 
         <!-- ============ KONTAKT ============ -->
-        <section id="kontakt" class="section contact" data-clip="Kontakt">
+        <section id="kontakt" class="section contact nur-kontakt" data-clip="Kontakt">
             <div class="contact-grid">
                 <div class="contact-left">
                     <h2 class="h2 decode">Lust auf ein Projekt?</h2>
@@ -510,30 +513,30 @@
             <h3>1. Verantwortliche Person</h3>
             <p>Julien Bernath, Schweiz<br>E-Mail: <a href="mailto:julien.bernath@gmx.ch">julien.bernath@gmx.ch</a></p>
             <h3>2. Zweck dieser Website</h3>
-            <p>Diese Website ist ein persönliches Portfolio. Sie zeigt Arbeiten, Projekte, Fähigkeiten und Kontaktmöglichkeiten von Julien Bernath.</p>
+            <p>Diese Website ist ein persönliches Portfolio. Sie zeigt Arbeiten, <span class="nur-kontakt">Projekte, Fähigkeiten und Kontaktmöglichkeiten</span><span class="ohne-kontakt">Projekte und Fähigkeiten</span> von Julien Bernath.</p>
             <h3>3. Technische Daten beim Besuch</h3>
             <p>Beim Aufruf der Website kann der Hosting-Anbieter automatisch technische Daten verarbeiten, etwa IP-Adresse, Datum und Uhrzeit, aufgerufene Seiten, Browsertyp, Betriebssystem und Referrer-URL. Diese Daten dienen dazu, dass die Website angezeigt werden kann, sicher funktioniert und Fehler nachvollziehbar sind.</p>
-            <h3>4. Kontakt per E-Mail und Formular</h3>
-            <p>Wenn Sie mich per E-Mail kontaktieren, werden Ihre Angaben zur Bearbeitung der Anfrage verwendet und nicht ohne Einwilligung an Dritte weitergegeben.</p>
-            <p>Beim Kontaktformular werden Name, E-Mail-Adresse, gewähltes Thema und Ihre Nachricht über den Dienst Web3Forms (Web3Forms, USA) an mein E-Mail-Postfach zugestellt. Die Daten werden nur für die Bearbeitung Ihrer Anfrage verwendet. Das Formular wird erst gesendet, wenn Sie zustimmen und auf «Nachricht senden» klicken. Ist die Zustellung über den Dienst nicht möglich, wird stattdessen Ihr E-Mail-Programm geöffnet.</p>
-            <h3>5. Externe Dienste und Links</h3>
-            <p>Die Website nutzt Google Fonts, das Kontaktformular nutzt den Zustelldienst Web3Forms, und es werden Inhalte von YouTube, TikTok und Apple Music eingebunden. Videos und die Playlist werden erst geladen, wenn Sie sie öffnen. Dabei können Daten an die jeweiligen Anbieter übertragen werden; es gelten deren Datenschutzbestimmungen.</p>
-            <h3>6. Lokale Speicherung</h3>
-            <p>Einstellungen wie Licht, Hintergrund, Cursor, abgehakte Shotlist-Punkte und entdeckte Effekte sowie ein nicht gesendeter Entwurf des Kontaktformulars werden nur lokal in Ihrem Browser gespeichert und nie übertragen.</p>
-            <h3>7. Cookies und Tracking</h3>
+            <h3 class="nur-kontakt">4. Kontakt per E-Mail und Formular</h3>
+            <p class="nur-kontakt">Wenn Sie mich per E-Mail kontaktieren, werden Ihre Angaben zur Bearbeitung der Anfrage verwendet und nicht ohne Einwilligung an Dritte weitergegeben.</p>
+            <p class="nur-kontakt">Beim Kontaktformular werden Name, E-Mail-Adresse, gewähltes Thema und Ihre Nachricht über den Dienst Web3Forms (Web3Forms, USA) an mein E-Mail-Postfach zugestellt. Die Daten werden nur für die Bearbeitung Ihrer Anfrage verwendet. Das Formular wird erst gesendet, wenn Sie zustimmen und auf «Nachricht senden» klicken. Ist die Zustellung über den Dienst nicht möglich, wird stattdessen Ihr E-Mail-Programm geöffnet.</p>
+            <h3><span class="nur-kontakt">5</span><span class="ohne-kontakt">4</span>. Externe Dienste und Links</h3>
+            <p>Die Website nutzt Google Fonts<span class="nur-kontakt">, das Kontaktformular nutzt den Zustelldienst Web3Forms,</span> und es werden Inhalte von YouTube, TikTok und Apple Music eingebunden. Videos und die Playlist werden erst geladen, wenn Sie sie öffnen. Dabei können Daten an die jeweiligen Anbieter übertragen werden; es gelten deren Datenschutzbestimmungen.</p>
+            <h3><span class="nur-kontakt">6</span><span class="ohne-kontakt">5</span>. Lokale Speicherung</h3>
+            <p>Einstellungen wie Licht, Hintergrund, Cursor, abgehakte Shotlist-Punkte und entdeckte Effekte<span class="nur-kontakt"> sowie ein nicht gesendeter Entwurf des Kontaktformulars</span> werden nur lokal in Ihrem Browser gespeichert und nie übertragen.</p>
+            <h3><span class="nur-kontakt">7</span><span class="ohne-kontakt">6</span>. Cookies und Tracking</h3>
             <p>Diese Website verwendet kein eigenes Tracking und keine Analyse-Tools. Externe Anbieter können beim Abspielen ihrer Inhalte eigene Cookies setzen.</p>
-            <h3>8. Ihre Rechte</h3>
+            <h3><span class="nur-kontakt">8</span><span class="ohne-kontakt">7</span>. Ihre Rechte</h3>
             <p>Sie können im Rahmen des Schweizer Datenschutzrechts Auskunft über die Bearbeitung Ihrer Personendaten verlangen und je nach Situation deren Berichtigung oder Löschung.</p>
-            <h3>9. Änderungen</h3>
+            <h3><span class="nur-kontakt">9</span><span class="ohne-kontakt">8</span>. Änderungen</h3>
             <p>Diese Erklärung kann angepasst werden, wenn sich die Website, die Dienste oder die rechtlichen Anforderungen ändern.</p>
-            <p class="privacy-date">Stand: November 2026</p>
+            <p class="privacy-date">Stand: Dezember 2026</p>
         </div>
     </dialog>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="script.js?v=3.1.0" defer></script>
-    <script src="fx.js?v=3.1.0" defer></script>
+    <script src="script.js?v=3.2.0" defer></script>
+    <script src="fx.js?v=3.2.0" defer></script>
     <script src="form-config.js?v=1" defer></script>
     <script src="contact.js?v=1" defer></script>
 </body>

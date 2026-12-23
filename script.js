@@ -523,7 +523,9 @@
     const tlTc = $('#tl-tc');
     const tlSpeed = $('#tl-speed');
     const tlHover = $('#tl-hover');
-    const sections = $$('main > section[data-clip]');
+    // Kontakt-Schalter (siehe Kopf von index.html): ausgeblendete Bereiche bekommen keinen Timeline-Clip
+    const kontaktAus = document.documentElement.dataset.kontakt === 'aus';
+    const sections = $$('main > section[data-clip]').filter(s => !(kontaktAus && s.classList.contains('nur-kontakt')));
     const navLinks = $$('.nav a[href^="#"]');
     const CLIP_COLORS = ['#E07F9B', '#4FAE9C', '#9C93E6', '#E3A93F', '#7FB2E5', '#E3A93F', '#E07F9B'];
     const TOTAL_SEC = 120;

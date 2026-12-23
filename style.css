@@ -1482,3 +1482,9 @@ body.fx-gold { --red: #D4A017; }
     .tool:hover .art-reaktion { animation: none; }
 }
 @media (hover: none) { .tool:hover .art-fraktal::before { transform: none; } }
+
+/* ---------- KONTAKT-SCHALTER (siehe Kopf von index.html) ---------- */
+html[data-kontakt="aus"] .nur-kontakt { display: none !important; }
+html:not([data-kontakt="aus"]) .ohne-kontakt { display: none; }
+/* Extras ist dann der letzte Bereich und übernimmt den Abstand zur Fusszeile */
+html[data-kontakt="aus"] #extras { padding-bottom: clamp(72px, 10vw, 140px); }

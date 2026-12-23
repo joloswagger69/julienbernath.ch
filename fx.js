@@ -140,6 +140,11 @@
         ['c-party', 'Party', 'Auf die Überschrift «Lust auf ein Projekt?» klicken.'],
         ['konami', "Director's Cut", 'Den Konami-Code drücken: ↑ ↑ ↓ ↓ ← → ← → B A.']
     ];
+    // Kontakt-Schalter (siehe Kopf von index.html): Effekte, die nur im Kontaktbereich auslösbar sind, nicht mitzählen
+    if (root.dataset.kontakt === 'aus') {
+        const nurKontakt = ['mailwave', 'plane', 'export', 'c-kaffee', 'c-party'];
+        for (let i = LIST.length - 1; i >= 0; i--) if (nurKontakt.includes(LIST[i][0])) LIST.splice(i, 1);
+    }
     const nameOf = (id) => (LIST.find(x => x[0] === id) || [])[1] || id;
 
     const foundSet = new Set(JB.store.get('jb2-found', []).filter(id => LIST.some(x => x[0] === id)));
